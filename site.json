@@ -239,6 +239,11 @@
   "モバイルバッテリー 軽量": [
    {
     "name": "エレコム モバイルバッテリー 5000mAh 薄型"
+   },
+   {
+    "name": "Anker Nano Power Bank 5000mAh（直挿し型。端子はUSB-CとLightningから選ぶ）",
+    "src": "楽天",
+    "q": "Anker Nano Power Bank 5000mAh 端子一体型"
    }
   ],
   "双眼鏡 8倍 コンサート": [
@@ -289,6 +294,32 @@
   "スマホ スタンド": [
    {
     "name": "エレコム スマホスタンド PWDSCHAMBK"
+   }
+  ],
+  "モバイルバッテリー 小型 軽量": [
+   {
+    "name": "Anker Nano Power Bank 5000mAh（直挿し型。端子はUSB-CとLightningから選ぶ）",
+    "src": "楽天",
+    "q": "Anker Nano Power Bank 5000mAh 端子一体型"
+   }
+  ],
+  "モバイルバッテリー 軽量 10000mAh": [
+   {
+    "name": "Anker Zolo Power Bank 10000mAh（ケーブル付き・約212g）",
+    "src": "楽天",
+    "q": "Anker Zolo Power Bank 10000mAh 30W"
+   }
+  ],
+  "モバイルバッテリー 大容量": [
+   {
+    "name": "Anker Zolo Power Bank 10000mAh（ケーブル付き・約212g）",
+    "src": "楽天",
+    "q": "Anker Zolo Power Bank 10000mAh 30W"
+   },
+   {
+    "name": "Anker Power Bank 20000mAh 87W（ケーブル付き・約430g）",
+    "src": "楽天",
+    "q": "Anker Power Bank 20000mAh 87W"
    }
   ]
  },
@@ -568,6 +599,24 @@
    "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/sundrug/cabinet/58/4901070902682.jpg",
    "me": 1254471,
    "item": "10061415"
+  },
+  "Anker Nano Power Bank 5000mAh（直挿し型。端子はUSB-CとLightningから選ぶ）": {
+   "url": "https://item.rakuten.co.jp/anker/a1645/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/tmb/a1/a1645n21_normal.jpg",
+   "me": 294713,
+   "item": "10001561"
+  },
+  "Anker Zolo Power Bank 10000mAh（ケーブル付き・約212g）": {
+   "url": "https://item.rakuten.co.jp/anker/a1688/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/listing/product/a1688/a1688_sub_1.jpg",
+   "me": 294713,
+   "item": "10002310"
+  },
+  "Anker Power Bank 20000mAh 87W（ケーブル付き・約430g）": {
+   "url": "https://item.rakuten.co.jp/anker/a1383/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/images/09779934/a1383_bk.jpg",
+   "me": 294713,
+   "item": "10001976"
   }
  },
  "ad_map": {
