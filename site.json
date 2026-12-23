@@ -569,5 +569,110 @@
    "me": 1254471,
    "item": "10061415"
   }
- }
+ },
+ "ad_map": {
+  "acrylic-stand-display-dust": [
+   "Up-T（アップティー）"
+  ],
+  "book-hotel-early-cancellation-policy": [
+   "じゃらんnet（宿泊予約）",
+   "JTB 国内宿泊・ツアー",
+   "アゴダ（ホテル予約）"
+  ],
+  "bromide-storage-fold-fade": [],
+  "can-badge-storage": [],
+  "concert-binoculars-guide": [],
+  "e-ticket-day-trouble-prep": [],
+  "first-trip-anxiety": [
+   "JTB 国内宿泊・ツアー",
+   "クラブツーリズム（国内ツアー）",
+   "じゃらんnet（宿泊予約）"
+  ],
+  "goods-line-prep-budget": [],
+  "goods-photo-smartphone": [
+   "Up-T（アップティー）"
+  ],
+  "goods-too-many-sorting": [],
+  "last-train-after-live": [
+   [
+    "じゃらんnet（宿泊予約）",
+    "終電に間に合わない夜に、会場近くの宿を探せる"
+   ],
+   [
+    "アゴダ（ホテル予約）",
+    "終電に間に合わない夜に、会場近くの宿を探せる"
+   ],
+   "エアトリ 夜行・高速バス"
+  ],
+  "live-day-before-checklist": [],
+  "live-doors-waiting-tips": [],
+  "live-outfit-light-packing": [],
+  "live-ticket-lottery-howto-and-next-move": [],
+  "live-trip-luggage-locker-hotel-storage": [
+   "じゃらんnet（宿泊予約）",
+   "アゴダ（ホテル予約）"
+  ],
+  "live-trip-packing-checklist": [
+   "じゃらんnet（宿泊予約）",
+   "JAMJAMライナー（高速バス）"
+  ],
+  "live-trip-save-transport-hotel": [
+   "JAMJAMライナー（高速バス）",
+   "エアトリ 夜行・高速バス",
+   "エクスペディア",
+   "アゴダ（ホテル予約）"
+  ],
+  "live-trip-solo-time-tips": [
+   "じゃらんnet（宿泊予約）",
+   "アゴダ（ホテル予約）"
+  ],
+  "live-trip-train-flight-booking": [
+   "エクスペディア",
+   "JTB 国内宿泊・ツアー",
+   "クラブツーリズム（国内ツアー）"
+  ],
+  "night-bus-trip-tips": [
+   "JAMJAMライナー（高速バス）",
+   "エアトリ 夜行・高速バス"
+  ],
+  "nui-plush-carry-and-care": [
+   "Up-T（アップティー）"
+  ],
+  "oshi-goods-display-shelf-saidan": [
+   "Up-T（アップティー）"
+  ],
+  "oshi-goods-overbuying-prevention": [],
+  "oshikatsu-budget-plan": [
+   "JAMJAMライナー（高速バス）",
+   "エアトリ 夜行・高速バス"
+  ],
+  "oshikatsu-card-overspend": [],
+  "oshikatsu-fixed-cost-review": [],
+  "oshikatsu-friends-comfortable-relationship": [
+   "Up-T（アップティー）"
+  ],
+  "oshikatsu-info-gathering-keep-going": [],
+  "oshikatsu-memories-photo-notebook": [],
+  "oshikatsu-savings-box": [],
+  "oshikatsu-schedule-money-notebook": [],
+  "oshikatsu-starter-items": [
+   "Up-T（アップティー）"
+  ],
+  "oshikatsu-talk-first-meeting": [],
+  "oshikatsu-tell-family": [],
+  "oshikatsu-tired-rest": [],
+  "penlight-battery-carry-tips": [],
+  "rainy-day-live-trip-goods-ticket": [
+   "じゃらんnet（宿泊予約）",
+   "アゴダ（ホテル予約）"
+  ],
+  "solo-live-first-time": [],
+  "towel-tshirt-wash-storage": [],
+  "trading-card-storage": [],
+  "winter-live-trip-cold-protection": [
+   "じゃらんnet（宿泊予約）",
+   "アゴダ（ホテル予約）"
+  ]
+ },
+ "_ad_map_note": "記事ごとに出す広告（name をそのまま、出す順）。[] は出さない。新しい記事を足したら必ず 1 行足す。選び方: 読む人の困りごとを、その広告が解くか。もう持っている物・お金を減らしたい人への買い物・心配を増やす物は出さない"
 }
